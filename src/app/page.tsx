@@ -524,7 +524,7 @@ export default function LandingPage() {
       <footer className="bg-[#FAFBFC] py-12">
         <div className="max-w-7xl mx-auto px-6 space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-8 border-b border-slate-200 text-sm">
-            <div className="md:col-span-5 space-y-2.5">
+            <div className="md:col-span-7 space-y-2.5">
               <div className="font-display font-bold text-base text-slate-950">
                 VisionTact GeoInt
               </div>
@@ -541,7 +541,7 @@ export default function LandingPage() {
               </p>
             </div>
 
-            <div className="md:col-span-3 space-y-2">
+            <div className="md:col-span-5 md:justify-self-end space-y-2">
               <div className="font-semibold text-xs text-slate-900">
                 Ecosystem &amp; Attribution
               </div>
@@ -572,39 +572,6 @@ export default function LandingPage() {
                     className="hover:text-slate-950 underline-offset-2 hover:underline"
                   >
                     Concept by Saqib Masood (saqibmasood.com)
-                  </a>
-                </li>
-              </ul>
-            </div>
-
-            <div className="md:col-span-4 space-y-2">
-              <div className="font-semibold text-xs text-slate-900">
-                Platform &amp; AI Indexing Routes
-              </div>
-              <ul className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs font-mono text-slate-600">
-                <li>
-                  <Link href="/login" className="hover:text-slate-950 transition-colors">
-                    /login
-                  </Link>
-                </li>
-                <li>
-                  <a href="/llms.txt" className="hover:text-slate-950 transition-colors">
-                    /llms.txt
-                  </a>
-                </li>
-                <li>
-                  <a href="/sitemap.xml" className="hover:text-slate-950 transition-colors">
-                    /sitemap.xml
-                  </a>
-                </li>
-                <li>
-                  <a href="/robots.txt" className="hover:text-slate-950 transition-colors">
-                    /robots.txt
-                  </a>
-                </li>
-                <li>
-                  <a href="/run" className="hover:text-slate-950 transition-colors">
-                    /run
                   </a>
                 </li>
               </ul>
