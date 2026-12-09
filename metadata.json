@@ -1,0 +1,5 @@
+{
+  "name": "Geospatial Intelligence Agent",
+  "description": "Geospatial Intelligence Demo API for running geospatial feature demos over HTTP.",
+  "requestFramePermissions": []
+}
